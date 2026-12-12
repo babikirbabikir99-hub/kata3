@@ -39,4 +39,4 @@ Con los libros del servidor de pruebas, el primer resultado es:
 
 ## Vídeo explicativo
 
-[Ver la defensa de la Kata 3](PEGA_AQUI_EL_ENLACE)
+[Ver la defensa de la Kata 3](https://youtu.be/bzJRrmwa06c)
