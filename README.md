@@ -36,7 +36,8 @@ Con los libros del servidor de pruebas, el primer resultado es:
 ## Repeticiones
 
 - Día 1. Implementé la consulta HTTP, la conversión a objetos y la salida JSON.
-
+- Día 2. Filtré los libros publicados desde 2020, incluido. Verifiqué que
+  `resumen.json` contiene «Órbitas» y «La torre», con un total de 2 libros.
 ## Vídeo explicativo
 
 [Ver la defensa de la Kata 3](https://youtu.be/bzJRrmwa06c)
